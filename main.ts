@@ -15,7 +15,7 @@ async function addMember(username: string) {
 
   const existingMembership = await octokit.rest.orgs
     .getMembershipForUser({
-      org: "plfanzen",
+      org: "pothloe-CTF",
       username: username,
     })
     .catch(() => null);
@@ -29,7 +29,7 @@ async function addMember(username: string) {
 
   return octokit.rest.orgs.createInvitation({
     invitee_id: user.data.id,
-    org: "plfanzen",
+    org: "pothloe-CTF",
     role: "admin",
   });
 }
