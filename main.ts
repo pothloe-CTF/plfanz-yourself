@@ -61,7 +61,7 @@ async function addAuthor(username: string) {
   return octokit.rest.orgs.createInvitation({
     invitee_id: user.data.id,
     org: "pothloe-CTF",
-    role: "member",
+    role: "direct_member",
     team_ids: [21171719],
   });
 }
